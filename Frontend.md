@@ -30,7 +30,7 @@ When the user gets logged in it fetches:
 1. `history`
 2. All the `playlists` and their songs
 
-Before fetching any song info it first searches in the [`song store`](./Frontend#🎧️-songs-ws). If the data isn't there it then requests to the backend.
+Before fetching any song info it first searches in the [`song store`](./Frontend#%EF%B8%8F-songs-ws). If the data isn't there it then requests to the backend.
 *This helps to speed up the process of playing songs*
 
 ### Stored Data
@@ -173,7 +173,7 @@ Every component first checks that if the song is stored here or not, if not it s
 
 The data stored in `info` does a lot of work.
 It works like a cache system, once the data is fetched it can be re-used instead of fetching it from the API which reduces time delay.
-So when the [`player`](./Frontend#🎬-player) or any other component requires a song info it checks here first if not then sends request to server.
+So when the [`player`](./Frontend#%EF%B8%8F-player) or any other component requires a song info it checks here first if not then sends request to server.
 
 ## 🎬️ Player
 
