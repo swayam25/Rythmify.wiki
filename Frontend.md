@@ -30,7 +30,7 @@ When the user gets logged in it fetches:
 1. `history`
 2. All the `playlists` and their songs
 
-Before fetching any song info it first searches in the [`song store`](./Frontend/#🎧️-songs-ws). If the data isn't there it then requests to the backend.
+Before fetching any song info it first searches in the [`song store`](./Frontend#🎧️-songs-ws). If the data isn't there it then requests to the backend.
 *This helps to speed up the process of playing songs*
 
 ### Stored Data
