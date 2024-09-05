@@ -188,8 +188,8 @@ This a core component of the app. All the song playing system is controlled by t
         meta: {},
         index: 0
     },
-    loading: false, // Where the player is in loading state or not
-    queue: [], // PLayer's queue
+    loading: false, // Whether the player is in loading state or not
+    queue: [], // Player's queue
     paused: true // Pause / Play state
 }
 ```
